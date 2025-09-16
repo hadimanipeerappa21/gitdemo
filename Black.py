@@ -1,1 +1,1 @@
-print("I like Black ")
+print("I like Black color!")
